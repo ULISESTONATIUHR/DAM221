@@ -1,4 +1,5 @@
 /*1.Zona Importaciones */
+import { router } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import {
   StyleSheet,
@@ -15,6 +16,8 @@ const HISTORIAL = [{ id: '1' }, { id: '2' }];
 export default function Interfaz2() {
   return (
     <SafeAreaView style={styles.container}>
+     onPress={() => router.push('/interfaz3')}
+     onPress={() => router.replace('/')}
       {/* Encabezado */}
       <View style={styles.header}>
         <View style={styles.headerTitulo}>

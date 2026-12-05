@@ -1,4 +1,5 @@
 /*1.Zona Importaciones */
+import { router } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import {
   StyleSheet,
@@ -14,6 +15,8 @@ export default function Interfaz5() {
   return (
     <SafeAreaView style={styles.container}>
       {/* Encabezado */}
+      onPress={() => router.back()}
+      onPress={() => router.replace('/')}
       <View style={styles.header}>
         <View style={styles.headerTitulo}>
           <Text style={styles.titulo}>Banco de Tiempo{'\n'}y Talento</Text>
@@ -22,7 +25,10 @@ export default function Interfaz5() {
           <Text style={styles.regresarTxt}>Regresar</Text>
         </Pressable>
       </View>
-
+{/* Botón */}
+<Pressable style={styles.btn} onPress={() => router.replace('/')}>
+  <Text style={styles.btnTxt}>Eliminar curso</Text>
+</Pressable>
       <ScrollView style={styles.cuerpo} contentContainerStyle={styles.cuerpoContenido}>
         {/* Datos del curso */}
         <View style={styles.datos}>

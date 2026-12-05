@@ -1,4 +1,5 @@
 /*1.Zona Importaciones */
+import { router } from 'expo-router';
 import { useState } from 'react';
 import { StatusBar } from 'expo-status-bar';
 import {
@@ -25,7 +26,6 @@ export default function Interfaz1() {
 
   return (
     <SafeAreaView style={styles.container}>
-    
       <View style={styles.header}>
         <Pressable style={styles.hamburguesa}>
           <View style={styles.linea} />
@@ -47,7 +47,7 @@ export default function Interfaz1() {
             </View>
 
             <View style={styles.botones}>
-              <Pressable style={styles.btn}>
+              <Pressable style={styles.btn} onPress={() => router.push('/interfaz2')}>
                 <Text style={styles.btnTxt}>Perfil usuario</Text>
               </Pressable>
               <Pressable style={styles.btn}>
@@ -66,6 +66,7 @@ export default function Interfaz1() {
 
       <StatusBar style="light" />
     </SafeAreaView>
+    
   );
 }
 
